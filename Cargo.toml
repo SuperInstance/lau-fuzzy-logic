@@ -1,0 +1,11 @@
+[package]
+name = "lau-fuzzy-logic"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Fuzzy logic and fuzzy systems — reasoning under uncertainty with degrees of truth"
+repository = "https://github.com/SuperInstance/lau-fuzzy-logic"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+nalgebra = { version = "0.33", features = ["serde-serialize"] }
